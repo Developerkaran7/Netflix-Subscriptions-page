@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix-Subscriptions-page</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Creating Netflix-Subscriptions-page -->
+     <div class="container">
+        <div class="col-1">
+            <img src="./logo.png" class="logo" alt="">
+            <ul>
+                <li><img src="./icon.png" alt="">Unlimited movies, TV shows and more</li>
+                <li><img src="./icon.png" alt="">Watch anywhere . Cancel anytime</li>
+                <li><img src="./icon.png" alt="">Ready to watch? Enter your email to create or restart your membership</li>
+                <li><img src="./icon.png" alt="">Download your shows to watch offline</li>
+                <li><img src="./icon.png" alt="">Create a profile for children</li>
+                <li><img src="./icon.png" alt="">Stream on 3 devices at the same time</li>
+
+            </ul>
+        </div>
+        <div class="col-2">
+            <h2><img src="./icon.png" alt="">Our plans, your way</h2>
+            <!-- Creating our form -->
+             <form action="">
+                <label for="free">
+                    <input type="radio" name="radio" id="free" checked>
+                    <span>Free</span> One Month 
+                </label>
+                <label for="paid">
+                    <input type="radio" name="radio" id="paid" checked>
+                    <span>$9.99 <small>/month</small></span>NO LIMITS
+                </label>
+                <br>
+                <p>Your Name</p>
+                <input type="text" placeholder="Enter Your Name">
+                <p>
+                    Email Address
+                    <br>
+                    <input type="email" placeholder="Enter Your Email Address">
+                </p>
+                <button type="submit">
+                    Subscribe
+                </button>
+                
+             </form>
+
+        </div>
+     </div>
+    
+</body>
+</html>
